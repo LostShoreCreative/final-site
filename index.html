@@ -9,6 +9,7 @@
     <link rel="icon" href="media/logo-v3.png"> 
 
     <link rel="stylesheet" href="styles/header-footer.css">
+    <link rel="stylesheet" href="styles/index-style.css">
 
     <script src="scripts/index-data.js" defer></script>   
 </head>
@@ -33,19 +34,19 @@
 
         <div id="favorite-projects">
             <div class="project-card" id="top-project">
-                <a href=""><img src="" alt=""></a>
-                <h2>To be</h2>
-                <p>Lorem Ipsum</p>
+                <a href="" class="project-btn"><img src="media/opengl-triangle.png" alt="" class="project-image"></a>
+                <h2 class="project-title">OpenGL</h2>
+                <p class="project-description">This is the example piece so I can see what it will look like once finished</p>
             </div>
             <div class="project-card" id="cool-project-1">
-                <a href=""><img src="" alt=""></a>
-                <h2>Populated</h2>
-                <p>Lorem Ipsum</p>
+                <a href="" class="project-btn"><img src="media/logo-v3.png" alt="" class="project-image"></a>
+                <h2 class="project-title">To Be Populated</h2>
+                <p class="project-description">Lorem Ipsum</p>
             </div>
             <div class="project-card" id="cool-project-2">
-                <a href=""><img src="" alt=""></a>
-                <h2>With data from JSON</h2>
-                <p>Lorem Ipsum</p>
+                <a href="" class="project-btn"><img src="media/logo-v3.png" alt="" class="project-image"></a>
+                <h2 class="project-title">With data from JSON</h2>
+                <p class="project-description">Lorem Ipsum</p>
             </div>
         </div>
 
@@ -73,15 +74,15 @@
         <div id="repository-quick-links">
             <!--TODO: add images to bg of each card -->
             <!--TODO: href for the a tags will need to be updated to include key/value data transfer-->
-            <div class="quick-card">
+            <div class="quick-card" id="past-quick-link">
                 <h1>Past Projects</h1>
                 <a href="project-repo.html"></a>
             </div>
-            <div class="quick-card">
+            <div class="quick-card" id="current-quick-link">
                 <h1>Current Projects</h1>
                 <a href="current-activities.html"></a>
             </div>
-            <div class="quick-card">
+            <div class="quick-card" id="future-quick-link">
                 <h1>Future/Dream Projects</h1>
                 <a href="goal-post.html"></a>
             </div>
@@ -92,10 +93,11 @@
     <footer>
         <div id="socials">
             <!--TODO: replace with icons -->
-            <a href="">Youtube</a>
-            <a href="">Twitch</a>
-            <a href="">GitHub</a>
-            <a href="">Linked-In</a>
+            <!--TODO: fill in href-->
+            <a href="" id="youtube">Youtube</a>
+            <a href="" id="twitch">Twitch</a>
+            <a href="" id="github">GitHub</a>
+            <a href="" id="linked-in">Linked-In</a>
         </div>
     </footer>
 </body>
