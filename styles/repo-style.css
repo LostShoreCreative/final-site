@@ -1,0 +1,32 @@
+:root
+{
+    --primary-color: #008080;
+    --secondary-color: #B1740F;
+    --accent-color-1: #34312D;
+    --accent-color-2: #96616B;
+    --against-dark: #E8D6CB;
+}
+
+main
+{
+    display: grid;
+    grid-template-columns: 1fr 11fr;
+}
+
+#project-list
+{
+    grid-column: 1/2;
+    background-color: var(--accent-color-1);
+    color: var(--against-dark);
+    margin: 10px 10px;
+    padding: 15px 15px;
+    height: fit-content;
+    border-radius: 7px;
+}
+
+.project-link
+{
+    text-decoration: none;
+    color: var(--against-dark);
+    padding-left: 1em;
+}

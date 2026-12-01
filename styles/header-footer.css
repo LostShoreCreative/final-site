@@ -60,7 +60,7 @@ nav a
     width: 150px;
     text-align: center;
     padding-top: 7px;
-    transition: background-color 0.5s ease, transform 0.05s ease;
+    transition: background-color 0.3s ease, transform 0.1s ease;
 
 }
 
