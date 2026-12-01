@@ -1,7 +1,7 @@
 {
-    "project-list" : [
-        ["Learning OpenGL", "open-gl"],
-        ["Working With Unity", "unity"],
+    "projectList" : [
+        ["OpenGL", "open-gl"],
+        ["Unity", "unity"],
         ["Web Design", "web-des"]
     ]
 }

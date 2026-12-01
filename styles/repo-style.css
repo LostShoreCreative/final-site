@@ -22,6 +22,8 @@ main
     padding: 15px 15px;
     height: fit-content;
     border-radius: 7px;
+    flex-direction: column;
+    display: flex;
 }
 
 .project-link
