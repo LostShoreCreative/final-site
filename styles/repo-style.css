@@ -31,4 +31,27 @@ main
     text-decoration: none;
     color: var(--against-dark);
     padding-left: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.project-link:hover
+{
+    background-color: var(--secondary-color);
+    border-radius: 5px;
+}
+
+#project
+{
+    max-width: 900px;
+}
+
+#title
+{
+    text-align: center;
+}
+
+#project-banner
+{
+    aspect-ratio: 1/1;
+    width: 400px;
 }
