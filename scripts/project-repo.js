@@ -1,13 +1,13 @@
 //TODO: build and use as a template for the other pages
-document.addEventListener("DOMContentLoaded", loadProjectList);
+document.addEventListener("DOMContentLoaded", readListJSON);
 
-var projectInfo;
+let repoData = {};
 
 function readListJSON()
 {
     const PROJECT_BAR = document.getElementById("project-list");
 
-    fetch("./scripts/data/project-key.json")
+    fetch("./scripts/data/projects.json")
         .then(response => {
             if( !response.ok )
             {
@@ -16,9 +16,7 @@ function readListJSON()
             return response.json();
         })
         .then(data => {
-            console.log(data);
             const titles = data.projectList;
-            console.log(titles);
             titles.forEach(element => {
                 const link = document.createElement("a");
                 link.classList.add("project-link");
@@ -26,16 +24,32 @@ function readListJSON()
                 const textNode = document.createTextNode(element[0]);
                 link.appendChild(textNode);
 
-                console.log(link);
+                link.href = `./project-repo.html?selected_project=${element[1]}`;
+
                 PROJECT_BAR.appendChild(link);
             });
+            repoData = data;
+            chooseActiveProject();
         })  
         .catch(error => console.error('Failed to fetch data:', error))
 }
 
-function loadProjectList()
+function chooseActiveProject()
 {
-    readListJSON();
+    const params = new URLSearchParams(window.location.search);
+    selectedProject = params.get("selected_project");
+    if (!selectedProject) 
+    {
+        const FIRST_PROJECT = 0;
+        const PROJECT_KEY = 1;
+        loadProject(repoData.projectList[FIRST_PROJECT][PROJECT_KEY]);
+    }
+}
 
-    console.log(projectInfo);
+
+function loadProject(project)
+{
+    const PROJECT_DIV = document.getElementById("project");
+    var curChild;
+    console.log(PROJECT_DIV.children)
 }
