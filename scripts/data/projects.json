@@ -5,8 +5,30 @@
         ["Web Design", "web-des"]
     ],
     "projects" : {
-        "open-gl" : [],
-        "unity" : [],
+        "open-gl" : [
+            "Learnig OpenGL",
+            ["./media/opengl-triangle.png", "open-gl hello triangle"],
+            "This has been my project of late. Learning how to work with the GPU on a computer to make it draw various things to the screen. While currently it is only able to draw simple things such as triangles or squares progress is being made",
+            [
+                "Set up OpenGL and SDL3",
+                "Load OpenGL functions from graphics driver",
+                "Make a triangle",
+                "Work with shaders to add color",
+                "Load Textures with shaders"
+            ]
+        ],
+        "unity" : [
+            "Working With Unity",
+            ["./media/unity.webp", "XCom based logo"],
+            "This is one I have worked on in the past. I need to get back into it to finish it up but it serves as a pretty good base for learning how to work with both Unity and just game engines in general. It helped grow my skills and joy of programming so I look at it fondly even if I haven't worked on it in a while",
+            [
+                "Download and set up Unity",
+                "Configure both editor and vscode",
+                "Begin coding the game",
+                "Drop as I moved new pc",
+                "Restarted"
+            ]
+        ],
         "web-des" : []
     }
 }

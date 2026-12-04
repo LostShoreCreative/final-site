@@ -44,12 +44,32 @@ function chooseActiveProject()
         const PROJECT_KEY = 1;
         loadProject(repoData.projectList[FIRST_PROJECT][PROJECT_KEY]);
     }
+    else
+    {
+        loadProject(selectedProject);
+    }
 }
 
 
-function loadProject(project)
+function loadProject(project_key)
 {
-    const PROJECT_DIV = document.getElementById("project");
-    var curChild;
-    console.log(PROJECT_DIV.children)
+    const project = repoData.projects[project_key];
+
+    document.getElementById("title").textContent = project[0];
+
+    const project_img = document.getElementById("project-banner");
+    project_img.src = project[1][0];
+    project_img.alt = project[1][1];
+
+    document.getElementById("description").textContent = project[2];
+
+    const timeline = document.getElementById("timeline-list");
+    const timeline_elements = project[3];
+
+    timeline_elements.forEach(element => {
+        const list_item = document.createElement("ul");
+        list_item.textContent = element;
+        timeline.appendChild(list_item);
+    });
+
 }
