@@ -1,0 +1,7 @@
+{
+    "projectList" : [
+        ["Game Engine", "game-engine"],
+        ["Human Story", "story"],
+        ["RP Server", "rp-server"]
+    ]
+}
