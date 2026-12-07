@@ -47,3 +47,21 @@ main
     background-color: var(--secondary-color);
     border-radius: 5px;
 }
+
+#required-projects
+{
+    background-color: var(--accent-color-1);
+    width: fit-content;
+}
+
+.project-card
+{
+    background-color: var(--against-dark);
+    width: 200px;
+}
+
+.img-link
+{
+    width: 100px;
+    aspect-ratio: 1/1;
+}

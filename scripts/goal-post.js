@@ -23,7 +23,7 @@ function readListJSON()
                 const textNode = document.createTextNode(element[0]);
                 link.appendChild(textNode);
 
-                link.href = `./project-repo.html?selected_project=${element[1]}`;
+                link.href = `./goal-post.html?selected_project=${element[1]}`;
 
                 PROJECT_BAR.appendChild(link);
             });
@@ -54,4 +54,32 @@ function loadProject(project_key)
     const project = repoData.projects[project_key];
 
     document.getElementById("title").textContent = project[0];
+    document.getElementById("explanation").textContent = project[1];
+
+    const required_element = document.getElementById("required-projects");
+
+    const projects = project[2];
+    
+    projects.forEach(element => {
+        console.log(element);
+        const container = document.createElement("div");
+        container.classList.add("project-card")
+
+        const link = document.createElement("a");
+        link.href = element[0];
+
+        const img = document.createElement("img");
+        img.classList.add("img-link")
+        img.src = element[1][0];
+        img.alt = element[1][1];
+        link.appendChild(img);
+
+        const title = document.createElement("h3");
+        title.textContent=element[2];
+
+        container.appendChild(link);
+        container.appendChild(title);
+        required_element.append(container);
+    })
+
 }

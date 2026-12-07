@@ -7,7 +7,14 @@
     "projects" : {
         "game-engine" : [
             "Making a Game Engine",
-            
+            "Blah blah blah, I'll put some actual text here in a bit just want to get it all written out first so I can start the css for this page",
+            [
+                [
+                    "project-repo.html?selected_project=open-gl",
+                    ["./media/opengl-triangle.png", "opengl hello triangle"],
+                    "Learning OpenGL"
+                ]
+            ]
         ]
     }
 }
