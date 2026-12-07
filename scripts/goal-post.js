@@ -32,3 +32,26 @@ function readListJSON()
         })  
         .catch(error => console.error('Failed to fetch data:', error))
 }
+
+function chooseActiveProject()
+{
+    const params = new URLSearchParams(window.location.search);
+    selectedProject = params.get("selected_project");
+    if (!selectedProject) 
+    {
+        const FIRST_PROJECT = 0;
+        const PROJECT_KEY = 1;
+        loadProject(repoData.projectList[FIRST_PROJECT][PROJECT_KEY]);
+    }
+    else
+    {
+        loadProject(selectedProject);
+    }
+}
+
+function loadProject(project_key)
+{
+    const project = repoData.projects[project_key];
+
+    document.getElementById("title").textContent = project[0];
+}
