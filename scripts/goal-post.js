@@ -61,11 +61,11 @@ function loadProject(project_key)
     const projects = project[2];
     
     projects.forEach(element => {
-        console.log(element);
         const container = document.createElement("div");
         container.classList.add("project-card")
 
         const link = document.createElement("a");
+        link.classList.add("link");
         link.href = element[0];
 
         const img = document.createElement("img");
@@ -75,11 +75,25 @@ function loadProject(project_key)
         link.appendChild(img);
 
         const title = document.createElement("h3");
-        title.textContent=element[2];
+        title.classList.add("project-titles")
+        title.textContent = element[2];
+
+        const para = document.createElement("p");
+        para.classList.add("project-paras");
+        para.textContent = element[3];
 
         container.appendChild(link);
         container.appendChild(title);
+        container.appendChild(para);
         required_element.append(container);
     })
 
+    const timeline = document.getElementById("roadmap-list");
+    const timeline_elements = project[3];
+    timeline_elements.forEach( element => {
+        const list_element = document.createElement("li");
+        list_element.textContent = element;
+
+        timeline.appendChild(list_element);
+    })
 }

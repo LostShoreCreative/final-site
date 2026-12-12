@@ -66,7 +66,7 @@ function loadProject(project_key)
     const timeline_elements = project[3];
 
     timeline_elements.forEach(element => {
-        const list_item = document.createElement("ul");
+        const list_item = document.createElement("li");
         list_item.textContent = element;
         timeline.appendChild(list_item);
     });

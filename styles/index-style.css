@@ -20,6 +20,23 @@
  *  implement greeter/hero area, figure out what you want that to look like
  */
 
+h1, h2
+{
+    font-family: "Orbitron", sans-serif;
+}
+
+#greeter
+{
+    margin: 10px auto;
+    text-align: center;
+    max-width: 900px;
+}
+
+p
+{
+    font-family: "Courier Prime", Courier, monospace;
+}
+
 #favorite-projects
 {
     background-color: var(--accent-color-1);
@@ -99,4 +116,38 @@
     height: 500px;
     background-color: var(--primary-color);
     margin: 10px 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: transform 0.2s ease;
+}
+
+.quick-card:hover
+{
+    transform: scale(1.05);
+}
+
+#past-quick-link
+{
+    background-image: url("../media/project-repo.jpg");
+    background-position: center center;
+    background-size: 100%;
+    color: var(--against-dark);
+}
+
+#current-quick-link
+{
+    background-image: url("../media/current-projects.jpg");
+    background-position: center center;
+    background-size: 100%;
+    color: var(--against-dark);
+}
+
+#future-quick-link
+{
+    background-image: url("../media/goal-post.jpg");
+    background-position: center center;
+    background-size: 100%;
+    color: var(--against-dark);
 }

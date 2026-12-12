@@ -12,8 +12,20 @@
                 [
                     "project-repo.html?selected_project=open-gl",
                     ["./media/opengl-triangle.png", "opengl hello triangle"],
-                    "Learning OpenGL"
+                    "Learning OpenGL",
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+                ],
+                [
+                    "project-repo.html?selected_project=unity",
+                    ["./media/unity.webp", "Unity Engine Development"],
+                    "Learning Engines",
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
                 ]
+            ],
+            [
+                "Learn how to render 3d environments and build a UI from a low level",
+                "Work with preexisting game engines to figure out what mine should have at bare minimum",
+                "Learn to design specific features that will be tailored to the style of game I want to make such as custom LODs"
             ]
         ]
     }
